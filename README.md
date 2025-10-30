@@ -20,6 +20,39 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+
+## 🚀 Setting up the project 
+
+
+### 1️⃣ Clone the repository
+
+    
+```bash
+git clone https://github.com/maptechnologies/maptechnologies-hacktoberfest-2025.git
+
+```
+
+### 3️⃣ Install dependencies
+
+Run the following command to install all required packages:
+```bash
+npm install
+```
+
+
+### 4️⃣ Start the development server
+
+Run the command below to start the project:
+```bash
+npm run dev
+```
+
+### 5️⃣ View the project
+
+Open [http://localhost:3000] with your browser to see the result.
+
+
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
